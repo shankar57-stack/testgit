@@ -1,4 +1,4 @@
 
-print("manishankar",2+3)
+print("manishankar")
 s=input("say ur name ")
 print(s)
