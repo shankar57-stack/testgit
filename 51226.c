@@ -7,4 +7,4 @@ int main() {
     printf("%s%s%s\n", s1, separator, s2);
 
     return 0;
-}
+} 

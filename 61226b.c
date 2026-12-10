@@ -1,7 +1,7 @@
 #include <math.h>
 #include <stdio.h>
 
-int main() {
+int main() {ṇ
     char s[1000];
     int n;
     float f;
