@@ -4,7 +4,6 @@ int main() {
     int a, b;
     scanf("%d %d", &a, &b);
 
-    // code here
     int temp=a;
     a=b;
     b=temp;
