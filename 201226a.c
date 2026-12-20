@@ -4,13 +4,13 @@
 
 int main() {
     char *name;
-    name = malloc(1);
+    name = malloc(100);
     realloc(name,100);
     strcpy(name, "Hello, World!");
 
     printf("%s", name);
 
     free(name);
-
+    printf("%s", name);
     return 0;
 }
