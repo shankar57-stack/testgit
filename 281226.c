@@ -1,14 +1,16 @@
 #include <stdio.h>
  
 
-void PrintReverseOrder(int N)
+int  fib(int n)
 {
-    if (N <= 0) {
-        return;
+    if (n==0) {
+        return 0 ;
+    }
+    if (n==1  || n==2){
+        return 1 ;
     }
     else {
-        printf("%d ", N);
-        PrintReverseOrder(N - 1);
+        return (fib(n-1)+fib(n-2));
     }
 }
  
@@ -16,7 +18,8 @@ int main()
 {
     int N = 5;
  
-    PrintReverseOrder(N);
+    fib(N);
+    
  
     return 0;
 }
